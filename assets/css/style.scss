@@ -3,6 +3,21 @@
 
 @import "{{ site.theme }}";
 
+// Panoramas can extend beyond the article column on wide screens.
+// The max() keeps them from shrinking when the article is already wider.
+@media screen and (min-width: 1200px) {
+	#main_content img.panorama-image,
+	.inner_left img.panorama-image {
+		box-sizing: border-box;
+		display: block;
+		width: max(100%, 75vw);
+		max-width: none;
+		height: auto;
+		left: var(--panorama-offset, 0px);
+		margin-inline: calc((100% - max(100%, 75vw)) / 2);
+	}
+}
+
 .background_img {
 	background-image: url('{{ site.baseurl }}/images/header/harunokinsen_out_png.png');
 	background-repeat: no-repeat;

@@ -71,6 +71,7 @@ title: 想法等
 <h6 id="o202210" class="omoi-month-title">10</h6>
 <code style="background-color:#77308e">10/05</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-5构图实验.html"> 构图尝试</a><br>
 <code style="background-color:#77308e">10/06</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-6日落.html"> 日落</a><br>
+<code style="background-color:#77308e">10/10</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-10小词典.html"> 小词典</a><br>
 <code style="background-color:#77308e">10/19</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-19谈谈方法.html"> 谈谈方法&导论～re</a><br>
 <code style="background-color:#77308e">10/23</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-23纯粹理性批判re1.html"> 纯粹理性批判～re1:序</a><br>
 <code style="background-color:#77308e">10/28</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2022-10-28日落.html"> 日落</a><br>
@@ -234,6 +235,12 @@ title: 想法等
 <code style="background-color:#C24E63">09/13</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-9-13小花.html"> 小花</a><br>
 <!-- <hr style="width:50px;text-align:left;margin-left:0"> -->
 
+<h6 id="o202611" class="omoi-month-title">11</h6>
+
+<code style="background-color:#B7536A">11/1</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-11-1乗鞍高原.html"> 乗鞍高原</a><br>
+<code style="background-color:#B7536A">11/14</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-11-14天桥立.html"> 天桥立</a><br>
+<code style="background-color:#B7536A">11/21</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-11-21anki.html"> anki</a><br>
+<!-- <hr style="width:50px;text-align:left;margin-left:0"> -->
 
 <!-- <h3 id="olitcontrib">微小的工作</h3> -->
 

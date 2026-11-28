@@ -34,6 +34,14 @@ layout: map_homepage
 
 <h5>秋冬</h5>
 
+<code class="yama-badge yama-badge--hairband">赤石山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/kaikoma/kaikoma_2611.html"> 甲斐駒ヶ岳</a><br>
+
+<code class="yama-badge yama-badge--hairband">独立火山</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/asama/asama2611.html"> 浅間山</a><br>
+
+<code class="yama-badge yama-badge--hairband">木曽山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/utsugidake/utsugidake2611.html"> 空木岳</a><br>
+
+<code class="yama-badge yama-badge--hairband">越後山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/tanigawadake/tanigawadake2610.html"> 谷川岳</a><br>
+
 <code class="yama-badge yama-badge--hairband">赤石山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/kitadake/kitadake2610.html"> 北岳</a><br>
 
 <code class="yama-badge yama-badge--hairband">飛騨山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/tateyama/tateyama2610.html"> 立山</a><br>

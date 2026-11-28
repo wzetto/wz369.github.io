@@ -141,7 +141,7 @@ body:has(.kitadake2610-splat-embed) #main_content.inner > p {
 <p style="text-align: center;"><em>山脊处远望仙丈ヶ岳・甲斐駒ヶ岳方向.</em></p>
 远景分别是中央阿尔卑斯,北阿尔卑斯和八ヶ岳．
 <p style="text-align: center;">
-  <img src="https://drive.google.com/thumbnail?id=1x6ZZdkjwm0rQOJ4bgtS_-g2nKpXY5pGc&sz=w1600" width="600px"/>
+  <img src="https://drive.google.com/thumbnail?id=1x6ZZdkjwm0rQOJ4bgtS_-g2nKpXY5pGc&sz=w2800" width="1600px"/>
 </p>
 
 <p style="text-align: center;">
@@ -153,6 +153,13 @@ body:has(.kitadake2610-splat-embed) #main_content.inner > p {
 <p style="text-align: center;">
   <img src="https://drive.google.com/thumbnail?id=1kq53VQS_yZTSP_4vQmZ4p7CImt_LeBVu&sz=w1600" width="600px"/>
 </p>
+
+<p style="text-align: center;"><em>高嶺和凤凰三山.地蔵岳的尖锐岩塔在城市平原也能辨识.</em></p>
+
+<p style="text-align: center;">
+  <img src="https://drive.google.com/thumbnail?id=1NdG8KQL0SKonE_wYQlYtmIBhrKlhvfen&sz=w1600" width="600px"/>
+</p>
+
 
 <p style="text-align: center;"><em>焼岳，笠ヶ岳，槍-穂高連峰方向远望.右侧常念岳形成一道清晰可见的白线.</em></p>
 
