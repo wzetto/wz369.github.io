@@ -4,7 +4,7 @@ layout: default
 hide_header: false
 ---
 
-<img src="https://drive.google.com/thumbnail?id=1eNW-8aKNSI5Qk6-37yjbJ3BbMWyYodFY&sz=w2400"  width="1200px"><br>
+<img src="https://drive.google.com/thumbnail?id=1eNW-8aKNSI5Qk6-37yjbJ3BbMWyYodFY&sz=w2400"  width="800px"><br>
 
 <style>
   .home-essay-nav {

@@ -34,9 +34,15 @@ layout: map_homepage
 
 <h5>秋冬</h5>
 
+<code class="yama-badge yama-badge--hairband">飛騨山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/norikura/norikura_2612.html"> 乗鞍岳（冬）</a><br>
+
+<code class="yama-badge yama-badge--hairband">八ヶ岳火山群</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/yatsugadake/2612/akadake_2612.html"> 赤岳2（冬）</a><br>
+
+<code class="yama-badge yama-badge--hairband">丹沢山地</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/tanzawa/2611_touno/tounodake.html"> 塔ノ岳</a><br>
+
 <code class="yama-badge yama-badge--hairband">赤石山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/kaikoma/kaikoma_2611.html"> 甲斐駒ヶ岳</a><br>
 
-<code class="yama-badge yama-badge--hairband">独立火山</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/asama/asama2611.html"> 浅間山</a><br>
+<code class="yama-badge yama-badge--hairband">浅間・烏帽子火山群</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/asama/asama2611.html"> 浅間山</a><br>
 
 <code class="yama-badge yama-badge--hairband">木曽山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/utsugidake/utsugidake2611.html"> 空木岳</a><br>
 
@@ -48,7 +54,7 @@ layout: map_homepage
 
 <code class="yama-badge yama-badge--hairband">飛騨山脈</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/kasagadake/kasagadake2610.html"> 笠ヶ岳</a><br>
 
-<code class="yama-badge yama-badge--hairband">八ヶ岳山系</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/yatsugadake/yatsugadake01.html"> 赤岳-硫黄岳縦走</a><br>
+<code class="yama-badge yama-badge--hairband">八ヶ岳火山群</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/yatsugadake/yatsugadake01.html"> 赤岳-硫黄岳縦走</a><br>
 
 <code class="yama-badge yama-badge--hairband">湘南海岸</code><a href="https://wzetto.github.io/wz369.github.io/yamanobo/chigasaki_bay/chigasaki01.html"> 湘南海岸骑行</a><br>
 
