@@ -82,3 +82,11 @@ js_url: /js/map_norikura2612.js
 <p style="text-align: center;">
   <img src="https://drive.google.com/thumbnail?id=1oGUvJKiirGw5ZdXM1plHyG-SQTqWGUEp&sz=w1600" width="600px"/>
 </p>
+
+唯一能看的景是鉢盛山.远看雪线刚好在山脊往上,隆起的雪包仿佛米饭盛在碗里.大概这就是名字的由来?
+
+<p style="text-align: center;">
+  <img src="https://drive.google.com/thumbnail?id=1EFFvtT1JSZh2sWvug3Ut8CuLKNRjZOzM&sz=w1600" width="600px"/>
+</p>
+
+#### <a href="{{ '/yamanobo/yamanobo.html' | relative_url }}"><img src="{{ '/images/icon/ico_detailarw_bk.svg' | relative_url }}" alt="back" style="height:0.9em; vertical-align:middle;"></a>

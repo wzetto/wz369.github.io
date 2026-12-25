@@ -242,6 +242,10 @@ title: 想法等
 <code style="background-color:#B7536A">11/21</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-11-21anki.html"> anki</a><br>
 <!-- <hr style="width:50px;text-align:left;margin-left:0"> -->
 
+<h6 id="o202612" class="omoi-month-title">12</h6>
+
+<code style="background-color:#AD5971">12/26</code><a href="https://wzetto.github.io/wz369.github.io/omoi_main/essays/2026-12-26无人机.html"> 无人机</a><br>
+
 <!-- <h3 id="olitcontrib">微小的工作</h3> -->
 
 <!-- - [Yuyake recognition](https://wzetto.github.io/wz369.github.io/omoi_main/yuyake_recog/Yuyake_recog.html)<br>

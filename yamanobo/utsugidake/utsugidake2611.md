@@ -223,4 +223,12 @@ body:has(.utsugidake2611-splat-embed) #main_content.inner > p {
   <img src="https://drive.google.com/thumbnail?id=19WR0FaTvpFTVNByNLhV6g34VvL_lj7Xv&sz=w1600" width="600px"/>
 </p>
 
+<p style="text-align: center;"><em>鈴鹿山脈，伊吹山</em></p>
+
+<p style="text-align: center;">
+  <img src="https://drive.google.com/thumbnail?id=1SVAnB7nq3k_qVGlcLEs0ltBUKi1bpprN&sz=w1600" width="600px"/>
+</p>
+
+想当年在琵琶湖山上遥望中部山脉.
+
 #### <a href="{{ '/yamanobo/yamanobo.html' | relative_url }}"><img src="{{ '/images/icon/ico_detailarw_bk.svg' | relative_url }}" alt="back" style="height:0.9em; vertical-align:middle;"></a>
